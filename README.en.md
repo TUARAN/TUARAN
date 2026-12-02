@@ -11,11 +11,11 @@
 <p align="center">
   <a href="https://2aran.com/about"><img src="https://img.shields.io/badge/FDE-AI%20Frontier%20Deployment-0f766e?style=for-the-badge" alt="FDE" /></a>
   <a href="https://2aran.com/about"><img src="https://img.shields.io/badge/KOL-Community-4338ca?style=for-the-badge" alt="KOL" /></a>
-  <a href="https://matrixlink.tech"><img src="https://img.shields.io/badge/MatrixLink-Founder-b45309?style=for-the-badge" alt="MatrixLink" /></a>
+  <a href="https://matrixlink.tech"><img src="https://img.shields.io/badge/MatrixLink-Head-b45309?style=for-the-badge" alt="MatrixLink" /></a>
 </p>
 
 <p align="center">
-  AI Frontier Deployment Engineer, community KOL, and founder of MatrixLink.<br />
+  AI Frontier Deployment Engineer, community KOL, and head of MatrixLink.<br />
   I research and ship AI agents, and wrote <em>Developer's Growth Handbook</em> and <em>AI Bots: The Complete Guide</em>.
 </p>
 

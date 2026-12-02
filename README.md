@@ -2,9 +2,9 @@
 
 # TUARAN
 
-![TUARAN — AI engineer, author and founder](assets/intro-typing.svg)
+![TUARAN — AI engineer, author and head of MatrixLink](assets/intro-typing.svg)
 
-AI deployment engineer, technical writer, and founder of [MatrixLink](https://matrixlink.tech). I work on AI agents, model tool protocols, and context engineering, then bring those capabilities into real products—from prototypes and deployment to authentication, testing, and maintenance.
+AI deployment engineer, technical writer, and head of [MatrixLink](https://matrixlink.tech). I work on AI agents, model tool protocols, and context engineering, then bring those capabilities into real products—from prototypes and deployment to authentication, testing, and maintenance.
 
 [Website](https://2aran.com) · [About](https://2aran.com/about) · [Publications](https://2aran.com/publications) · [Email](mailto:tuaran666@gmail.com)
 

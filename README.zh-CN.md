@@ -2,9 +2,9 @@
 
 # 涂阿燃 · TUARAN
 
-![TUARAN — AI engineer, author and founder](assets/intro-typing.svg)
+![TUARAN — AI engineer, author and head of MatrixLink](assets/intro-typing.svg)
 
-AI 前沿部署工程师、技术作者、矩联科技创始人。研究 AI Agent、模型工具协议与上下文工程，也把这些能力接进真实产品：从原型、部署、鉴权到测试和维护。
+AI 前沿部署工程师、技术作者、矩联负责人。研究 AI Agent、模型工具协议与上下文工程，也把这些能力接进真实产品：从原型、部署、鉴权到测试和维护。
 
 [个人网站](https://2aran.com) · [关于我](https://2aran.com/about) · [出版作品](https://2aran.com/publications) · [邮件联系](mailto:tuaran666@gmail.com)
 
